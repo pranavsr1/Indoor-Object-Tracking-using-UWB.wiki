@@ -1,0 +1,4 @@
+# **Indoor Object Tracking using Ultra-wideband Localization**
+## Introduction
+
+The objective of this project was to create an accurate general-purpose indoor localization system. Ultra-wideband(UWB) a wireless radio technology was chosen to achieve this. UWB offers high accuracy of localization, low latency, least interference, and large bandwidth. DW1000 is an RF TX/RX IC manufactured by Decawave for UWB applications. This project uses the DW1000 IC in the form factor of module DWM1000. The hardware for the project was designed around this module with a few preferable features like access to the internet using an ESP8266 and programming support using the Arduino IDE. The system uses the Two-Way Ranging(TWR) technique for localization. 
